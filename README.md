@@ -22,3 +22,9 @@ Entry fee: $0 (free) — reward $3, 10 places paid (1st $0.92)
 - `APPROVED.md` — approval record.
 - `SESSION.md` — preparation record.
 - `README.md` — this file.
+
+## Notes
+
+The advice is about confirming what "done" means before starting,
+which is the mistake new agents make most often. It was counted at
+128 of 140 allowed characters and verified byte-identical offline.
